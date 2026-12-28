@@ -1,20 +1,21 @@
 # Skills Treasure — Video Generation Skills
 
-Five production-grade, reusable, copyright-safe skills for viral Instagram Reels and YouTube Shorts, researched for India and USA formats. Each skill is a complete end-to-end production system: locked rules, reference/style system with measured specs, character/asset consistency, script formula, storyboard, visual generation prompts, animation and camera grammar, captions, voice/audio, editing, render specs, cover/thumbnail blueprint, SEO kit, quality gate, and failure fixes.
+Six production-grade, reusable, copyright-safe skills for viral Instagram Reels and YouTube Shorts, researched for India and USA formats. Each skill is a complete end-to-end production system: locked rules, reference/style system with measured specs, character/asset consistency, script formula, storyboard, visual generation prompts, animation and camera grammar, captions, voice/audio, editing, render specs, cover/thumbnail blueprint, SEO kit, quality gate, and failure fixes.
 
-## The 5 Skills
+## The 6 Skills
 
 1. [`01-hindi-horror-rule-story/SKILL.md`](01-hindi-horror-rule-story/SKILL.md) — Hindi Horror Rule Story. Painted-plate 9:16 Hindi/Hinglish animated horror, one clear rule, Roman Hindi word captions, cliffhanger parts. India core format.
 2. [`02-blocky-3d-rule-story/SKILL.md`](02-blocky-3d-rule-story/SKILL.md) — Blocky 3D Rule Story. 45–60s low-poly/blocky 3D, one town/world rule, fast narrator, word-by-word captions, consistent 3D set, twist ending. USA/global faceless format, adaptable to Hindi.
 3. [`03-ai-animal-soap-story/SKILL.md`](03-ai-animal-soap-story/SKILL.md) — AI Animal Soap Story. Silent/near-silent animal couple and cat soap micro-stories, one gesture, reaction cascade, emotional payoff, share/tag format.
 4. [`04-what-happens-if-cutaway/SKILL.md`](04-what-happens-if-cutaway/SKILL.md) — What Happens If Cutaway. Curiosity explainer: silly plan, mockery, cutaway proof, verified true fact. Save/share format.
 5. [`05-satisfying-loop-physics/SKILL.md`](05-satisfying-loop-physics/SKILL.md) — Satisfying Loop Physics. Silent seamless-loop physics, will-it-escape counter, real simulation, replay ending. Language-free faceless format.
+6. [`06-mind-parable-ink-story/SKILL.md`](06-mind-parable-ink-story/SKILL.md) — Mind Parable Ink Story. Ink-wash mind parables with one locked hero in white clothes and a red scarf, one visual metaphor for anger, anxiety, overthinking, ego, or letting go, escalation, a sudden stop, and a calm moral. Includes a dark-host variant for factual psychology-experiment stories. The agent suggests exactly five researched topics with scores, or accepts a manual topic or script.
 
 ## How to Use a Skill
 
 1. Open the skill file for the format you want.
 2. Give it to your AI coding/video agent as the skill/instruction file, with any reference images or videos the skill asks for.
-3. The agent presents topic/idea options first; you pick one, confirm duration and voice source.
+3. The agent presents topic/idea options first; you pick one, confirm duration and voice source. Skill 06 always suggests exactly five researched topics with scores, or accepts your manual topic or script.
 4. The agent writes the script, storyboards every shot, generates assets, renders a short preview for the quality gate, then renders the full video.
 5. Every finished video ships with a 9:16 cover, a 1280x720 thumbnail where the skill specifies one, and a full SEO kit `.md` (3 titles with Pick #1, description, chapters, pinned comment question, tags under 500 characters, hashtags).
 
@@ -48,8 +49,9 @@ README.md
 03-ai-animal-soap-story/SKILL.md
 04-what-happens-if-cutaway/SKILL.md
 05-satisfying-loop-physics/SKILL.md
+06-mind-parable-ink-story/SKILL.md
 ```
 
 ## Research Basis
 
-Formats selected from Dec 2026 India + USA short-form research: India hook-first voice storytelling with Hinglish/Hindi calibration and captions as a second hook; USA/global faceless repeatable formats recognised in 1 second; blocky 3D rule stories; silent animal soap share format; what-happens-if cutaway explainers; satisfying seamless loops. Each skill file contains its own why-it-works notes and production specs.
+Formats selected from Dec 2026 India + USA short-form research: India hook-first voice storytelling with Hinglish/Hindi calibration and captions as a second hook; USA/global faceless repeatable formats recognised in 1 second; blocky 3D rule stories; silent animal soap share format; what-happens-if cutaway explainers; satisfying seamless loops; ink-wash mind parables with a locked hero, one metaphor, escalation, sudden stop, and calm moral, plus a dark-host variant for factual experiment stories. Each skill file contains its own why-it-works notes and production specs.
